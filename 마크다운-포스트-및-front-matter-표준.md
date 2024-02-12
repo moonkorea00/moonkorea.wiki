@@ -1,7 +1,7 @@
 - <b>마크다운 파일</b>
 
   - 발행 포스트는 `src/_posts` 디렉토리에서 관리
-  - .md 확장자를 제외한 파일명은 URL path로 사용. 예) https://moonkorea.dev/React-블로그-성능-측정하고-개선하기
+  - .md 확장자를 제외한 파일명을 URL path로 사용. 예) https://moonkorea.dev/React-블로그-성능-측정하고-개선하기
 
     <img width="375" alt="Screen Shot 2024-02-12 at 3 31 02 PM" src="https://github.com/moonkorea00/moonkorea/assets/78708082/c112937d-614c-4840-bfd7-bd086f482522">
 
