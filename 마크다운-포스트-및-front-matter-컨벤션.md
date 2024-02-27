@@ -1,9 +1,8 @@
-- <b>마크다운 파일</b>
+- <b>마크다운 포스트</b>
 
-  - 발행 포스트는 `src/_posts` 디렉토리에서 관리
-  - .md 확장자를 제외한 파일명을 URL 경로로 사용. 
+  - 발행할 포스트는 `src/_posts` 디렉토리에서 관리
+  - `.md` 확장자를 제외한 파일명을 `URL 경로`로 사용
 
-    예)
     | 파일 경로 | 블로그 포스트 URL |
     | -------- | -------- |
     | src/_posts/Github-Actions로-사이트맵-갱신-자동화.md | https://www.moonkorea.dev/Github-Actions로-사이트맵-갱신-자동화 |
